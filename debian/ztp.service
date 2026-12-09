@@ -8,7 +8,7 @@ EnvironmentFile=-/etc/default/ztp
 ExecStart=/usr/lib/ztp/sonic-ztp
 StandardOutput=syslog
 StandardError=syslog+console
-UMask=177
+UMask=022
 User=root
 Group=root
 
